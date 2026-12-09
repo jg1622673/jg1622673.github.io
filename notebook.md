@@ -319,6 +319,16 @@ Traversing a list means looking at each item of the list. For each is iterative.
   The word index for the position of an element in a list. The same word is used for the position of a character in a string (for example, a letter in a word). So the first input to letter is the index.
 </details>
 
+<details>
+  <summary>Software Library</summary>
+  A software library is a collection of procedures that can be used in programs.
+</details>
+
+<details>
+  <summary>API's</summary>
+  An application program interface (API) documents what a programmer needs to know about using a library: it's a description of each procedure's purpose, inputs, and outputs (but not its algorithms).
+</details>
+
 
 
 
@@ -462,6 +472,12 @@ On the exam, you may see these four arithmetic operators: +, -, *, / (plus, minu
 -Order of operations: In a block language, the nesting of blocks determines the order of operations. For example, in <img width="201" height="33" alt="3-times(5+4)" src="https://github.com/user-attachments/assets/f1e87162-ffc7-411a-b813-ca3208738665" /> you can see that the + block is an input to the × block, so the expression means 3×(5+4). Similarly, <img width="201" height="33" alt="(3-times-5)+4" src="https://github.com/user-attachments/assets/572d423e-ff0a-40e0-ba91-a6b64163a43e" /> means (3×5)+4. In Snap!, it's as if there are parentheses around every operation. But in text languages, you can write 3 * 4 + 5 without parentheses, so they need the rules you learn in math class (multiplication before addition, and so on). The mod operator is like multiplication and division; it happens before addition and subtraction. So for example, 7 + 5 MOD 2 - 6 means 7 + 1 - 6, which is, of course, 2.
 
 -The conditional expression <img width="219" height="168" alt="if-example-preview-fractal-art" src="https://github.com/user-attachments/assets/35e3ca11-003e-4a9b-aa02-6cd3814faaf2" />would be written as<img width="230" height="142" alt="if-blocktran" src="https://github.com/user-attachments/assets/354acaef-d4fd-4834-a3a9-b3ec282ce547" />As in Snap!, if the condition (size) > 15 is true, the code inside the if statement runs; if the condition is false, the code does not run.
+
+-The definition for a reporter looks much like the definition for a command except that it includes a RETURN (like report). For example, this definition<img width="501" height="187" alt="square-roots-definition" src="https://github.com/user-attachments/assets/c1168bfc-fdc7-460c-a74f-7c68b5a88422" /> Would be written as <img width="344" height="102" alt="square-roots-definition-blocktran" src="https://github.com/user-attachments/assets/5fb596c1-81bc-4439-997c-77a7386d360f" />As with report in Snap!, when a RETURN statement is executed, the flow of control returns to the place in your code where the procedure was called, and the procedure returns the value of the expression inside the RETURN command or report block.
+
+-The conditional expression <img width="215" height="159" alt="ge-ifelse-no-hat" src="https://github.com/user-attachments/assets/d38cc6d6-228f-40ca-be41-911cc0db5858" /> would be written as<img width="150" height="121" alt="if-else-blocktran" src="https://github.com/user-attachments/assets/b65f6d8d-b2c9-45cb-8af9-2d9bb43a0ca5" />As in Snap!, if the condition a > b is true, the code in first block of statements runs; if it is false, the code in second block of statements runs.
+
+
 
 
 
