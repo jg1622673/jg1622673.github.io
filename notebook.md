@@ -456,6 +456,18 @@ The rules for how to use lists and how they behave differ depending on the progr
 
 -The<img width="157" height="24" alt="and-full-size" src="https://github.com/user-attachments/assets/1a47776d-0342-4544-bc82-b04f02e96d2c" />,<img width="144" height="24" alt="or" src="https://github.com/user-attachments/assets/82f983d9-ab1b-4e66-af8e-1a5648a5eefe" />, and<img width="104" height="24" alt="not" src="https://github.com/user-attachments/assets/3ac24fad-70c3-42c7-b994-a2b5ec94c72e" />blocks will appear as AND, OR, and NOT and will work exactly the same way as they do in Snap!.
 
+-The mod operator: The expression<img width="141" height="27" alt="17-mod-5" src="https://github.com/user-attachments/assets/fc951af4-17ab-44ba-98f2-cc5e0ac13ff8" />would be written as 17 MOD 5 on the exam. If you see an expression with variables as input to mod, such as a MOD b, you can assume that a is zero or positive, and b is strictly positive (because you can't divide by 0).
+On the exam, you may see these four arithmetic operators: +, -, *, / (plus, minus, times, divide) as well as MOD. Arithmetic operators are part of most programming languages. (Most text languages use * rather than × for multiplication because × isn't on most keyboards, and because it looks too much like the letter x.)
+
+-Order of operations: In a block language, the nesting of blocks determines the order of operations. For example, in <img width="201" height="33" alt="3-times(5+4)" src="https://github.com/user-attachments/assets/f1e87162-ffc7-411a-b813-ca3208738665" /> you can see that the + block is an input to the × block, so the expression means 3×(5+4). Similarly, <img width="201" height="33" alt="(3-times-5)+4" src="https://github.com/user-attachments/assets/572d423e-ff0a-40e0-ba91-a6b64163a43e" /> means (3×5)+4. In Snap!, it's as if there are parentheses around every operation. But in text languages, you can write 3 * 4 + 5 without parentheses, so they need the rules you learn in math class (multiplication before addition, and so on). The mod operator is like multiplication and division; it happens before addition and subtraction. So for example, 7 + 5 MOD 2 - 6 means 7 + 1 - 6, which is, of course, 2.
+
+-The conditional expression <img width="219" height="168" alt="if-example-preview-fractal-art" src="https://github.com/user-attachments/assets/35e3ca11-003e-4a9b-aa02-6cd3814faaf2" />would be written as<img width="230" height="142" alt="if-blocktran" src="https://github.com/user-attachments/assets/354acaef-d4fd-4834-a3a9-b3ec282ce547" />As in Snap!, if the condition (size) > 15 is true, the code inside the if statement runs; if the condition is false, the code does not run.
+
+
+
+
+
+
 
 
 
